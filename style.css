@@ -486,14 +486,14 @@ body {
 }
 .cart-summary-card{
   height: 550px;
+  width: 100%;
+  background-image: url(./img/summary.jpg);
   border-radius: 12px;
   overflow: hidden;
-  background-image: url(/HTML/img/summary.jpg);
-  background-size: cover;
-  background-position: center;
   position: relative;
   display: flex;
   align-items: flex-end;
+  z-index: 1;
 }
 .cart-summary-content{
   width: 100%;
@@ -589,9 +589,10 @@ color: var(--white);
   position: absolute;
   inset: 12px;
   border-radius: 9px;
-  background-image: url("/HTML/img/summary.jpg");
+  background-image: url("./img/summary.jpg");
   background-size: cover;
   background-position: center;
+  z-index: 0;
 }
 .cart-summary-content{
   position: relative;
