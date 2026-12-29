@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/Fresh-Bite-Project/style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+    <svg class="logo-image" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#0D1F10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 29 C10 27 10 17 18 15 C19 5 32 4 36 13 C45 9 53 17 48 26 L46 30 H18 Z"/>
+            <path d="M18 30 V34 H46 V30"/>
+            <path d="M14 40 L46 58 M46 40 L14 58"/>
+            <path d="M10 36 L18 44 M13 33 L21 41 M16 30 L24 38"/>
+            <path d="M43 38 L51 30 M46 41 L54 33 M49 44 L57 36"/>
+        </g>
+        <path d="M10 36 L18 44" stroke="#D89340" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <h1>Fresh Bite</h1>
+</div>
+    <ul class="navbar-link">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="nav-icons">
+        <div id="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="cart-icon" id="cartIcon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cartCount">0</span>
+        </div>
+        <div id="Contact">
+            <i class="fa-regular fa-circle-user"></i>
+        </div>
+    </div>
+</nav>
+    <section id="home">
+      <div class="container">
+       <div class="hero-section">
+        <h4>Home-Bite-Super</h4>
+        <h2>Best Catering <br>Website</h2>
+        <p>Freshly made, always! We offer delicious meals, made <br> with  quality ingredients, perfect for your office, events <br> or everyday cravings.</p> <br>
+           <button class="btn">Order Now</button>  <button class="Btn">View Menu</button>
+       </div>
+       <div id="image-container">
+        <img src="/Fresh-Bite-Project/img/foood-removebg-preview.png" alt="">
+       </div>
+      </div>
+    </section>
+    <section id="menu">
+      <div class="Container">
+        <div class="grid-container">
+         <div class="grid-items">
+          <i class="fa-solid fa-leaf"></i>
+          <h2>While Blue With</h2>
+          <p>Add a touch of freshness <br>
+           to your meal</p>
+         </div>
+
+         <div class="grid-items">
+          <i class="fa-brands fa-creative-commons-by"></i>
+          <h2>Firee Ronver</h2>
+          <p>Bold flavours, rich taste.</p>
+         </div>
+
+         <div class="grid-items">
+          <i  class="fa-solid fa-book-open"></i>
+          <h2>Marketican Whud</h2>
+          <p>Fresh, healthy, delicious.</p>
+         </div>
+
+         <div class="grid-items">
+          <i class="fa-brands fa-foursquare"></i>
+          <h2>Deep Yro</h2>
+          <p>Authentic and satisfying.</p>
+         </div>
+          <h2>Popular Dishes</h2>
+          <div class="slider-dots">
+          <span class="Dot"></span>
+          <span class="Dot-active"></span>
+          <span class="Dot"></span>
+          </div>
+        </div>
+        <div class="Grid-container">
+          <div class="food-card">
+            <img src="/Fresh-Bite-Project/img/creamy pasta.jpeg" alt="">
+            <h3>Creamy Pasta</h3>
+            <p>Rich and creamy pasta with fresh  <br>herbs and cheese.</p>
+            <h4><i class="fa-solid fa-naira-sign"></i>4,500</h4>
+            <div class="quantity-control">
+              <button class="minus">-</button>
+              <span class="quantity">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="add-to-cart">Add to cart </button>
+          </div>
+
+          <div class="food-card">
+            <img src="/Fresh-Bite-Project/img/chicken sandwish.jpeg" alt="">
+            <h3>Chicken Sandwish</h3>
+            <p>Fresh vegetable with grilled <br> chicken.</p>
+            <h4><i class="fa-solid fa-naira-sign"></i>3,500</h4>
+
+             <div class="quantity-control">
+              <button class="minus">-</button>
+              <span class="quantity">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="add-to-cart">Add to cart </button>
+          </div>
+          
+          <div class="food-card">
+            <img src="/Fresh-Bite-Project/img/fried rice.jpeg" alt="">
+            <h3>Special Fried Rice</h3>
+            <p>Tasty fried rice served with your <br> choice of protein. </p>
+            <h4><i class="fa-solid fa-naira-sign"></i>3,000</h4>
+
+             <div class="quantity-control">
+              <button class="minus">-</button>
+              <span class="quantity">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="add-to-cart">Add to cart </button>
+          </div>
+
+          <div class="food-card">
+            <img src="/Fresh-Bite-Project/img/grilled fish.jpeg" alt="">
+            <h3>Grilled Fish</h3>
+            <p>Freshly grilled fish with a side <br> of vegetable</p>
+            <h4><i class="fa-solid fa-naira-sign"></i>5,000</h4>
+
+             <div class="quantity-control">
+              <button class="minus">-</button>
+              <span class="quantity">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="add-to-cart">Add to cart </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cart-section">
+    <div class="Main-container">
+        <div class="food-card demo-card">
+            <div class="added-notification">
+                Added to cart!
+            </div>
+            <img src="/Fresh-Bite-Project/img/creamy pasta.jpeg" alt="Creamy Pasta">
+            <h3>Creamy Pasta</h3>
+            <p>Rich and creamy pasta with fresh <br>herbs and cheese.</p>
+            <h4><i class="fa-solid fa-naira-sign"></i>4,500</h4>
+            <div class="quantity-control">
+                <button class="minus">-</button>
+                <span class="quantity">1</span>
+                <button class="plus">+</button>
+            </div>
+            <button class="added-button" type="button">
+                <i class="fa-solid fa-check"></i> Added
+            </button>
+        </div>
+        <div class="cart-panel" id="CartPanel">
+            <h2>My Cart</h2>
+            <div id="cartItems"></div>
+            <h3>
+                Total: &#8358;<span id="cartTotal">0</span>
+            </h3>
+            <button id="checkoutBtn" class="checkout-btn">
+                Proceed to Checkout
+            </button>
+        </div>
+        <div class="cart-summary-card">
+            <div class="cart-summary-content">
+                <h2>Your Food, Your Choice!</h2>
+                <p>Delicious meals are just a click away.</p>
+                <button id="floatingCartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="floatingCartCount">0</span> Items
+                    - ₦<span id="floatingCartTotal">0</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="checkout-section" id="checkoutSection">
+      <button type="button" id="closeCheckout">&times;</button>
+        <h2>Complete Your Order</h2>
+        <input type="text" id="customerName" placeholder="Your Full Name">
+        <input type="tel" id="customerPhone" placeholder="Phone Number">
+        <textarea id="customerAddress" placeholder="Delivery Address"></textarea>
+        <button id="placeOrderBtn">Place Order</button>
+        <button id="confirmOrderBtn" style="display: none;">
+            I've Sent My Order
+        </button>
+    </div>
+    </div>
+</section>
+<div class="section-divider"></div>
+<section id="about" class="info-section">
+    <h2>About Fresh Bite</h2>
+    <p>
+        At Fresh Bite, we believe good food brings people together.
+        We serve delicious meals prepared with care and fresh ingredients.
+    </p>
+</section>
+<section id="contact" class="info-section">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to place an order?</p>
+    <p>We would love to hear from you.</p>
+    <a href="https://wa.me/08148293829">
+        Chat with us on WhatsApp
+    </a>
+    <footer class="site-footer">
+    <div class="footer-content">
+        <div>
+            <h2>Fresh Bite</h2>
+            <p>Fresh meals, delicious moments.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <h3>Connect With Us</h3>
+            <p>Order fresh and delicious meals today.</p>
+            <a href="#contact">Get in Touch</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Fresh Bite. All Rights Reserved.</p>
+    </div>
+</footer>
+</section>
+<script src="/Fresh-Bite-Project/script.js"></script>
+</body>
+</html>
+
+
+     
