@@ -17,7 +17,7 @@ document.querySelectorAll(".food-card:not(.demo-card)").forEach(card => {
         let quantity = 
         Number(quantityDisplay.textContent);
         if(quantity > 1){
-            quantityDisplay.textContent = quantity + 1
+            quantityDisplay.textContent = quantity - 1
         }
     });
     addButton.addEventListener("click", () => {
